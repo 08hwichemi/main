@@ -16,31 +16,27 @@
 
   <nav class="top">
     <a class="brand" href="#"><img src="assets/icons/brand.svg" alt=""><span>휘쌤</span><small>업무 도구 모음</small></a>
+    <div class="badge"><span class="dot"></span><span><span id="count"></span>개의 도구를 학교에서 쓰고 있어요</span></div>
     <a class="top-cta" href="#contact">강의·문의</a>
   </nav>
 
   <header class="hero">
-    <div class="badge"><span class="dot"></span><span><span id="count"></span>개의 도구를 학교에서 쓰고 있어요</span></div>
-    <h1>학교의 불편함을<br>직접 만든 앱으로 해결합니다</h1>
-    <p class="sub">수업, 평가, 학교 운영, 진학 지도까지. 휘쌤이 현장에서 쓰려고 만든 도구들을 한곳에 모았습니다. 카드를 누르면 설명을 보고 바로 접속할 수 있어요.</p>
-    <div class="filters" id="filters" role="tablist" aria-label="분류"></div>
-  </header>
-
-  <main class="grid" id="grid"></main>
-
-  <section class="contact" id="contact">
-    <div class="c-box">
-      <div class="c-text">
-        <h2>강의·연수 요청과 문의</h2>
-        <p>앱 사용 문의, 학교 적용 상담, 강의·연수 요청은 <b>아이스톡</b>에서 아래 이름을 찾아 메시지를 보내 주세요.</p>
-      </div>
+    <div class="h-main">
+      <h1>학교의 불편함을 <br>직접 만든 앱으로 해결합니다</h1>
+      <p class="sub">수업, 평가, 학교 운영, 진학 지도까지. 휘쌤이 현장에서 쓰려고 직접 만든 도구들입니다. 카드를 누르면 설명을 보고 바로 접속할 수 있어요.</p>
+      <div class="filters" id="filters" role="tablist" aria-label="분류"></div>
+    </div>
+    <aside class="h-contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">강의·연수 요청과 앱 문의</h2>
+      <p><b>아이스톡</b>에서 아래 이름을 검색해 메시지를 보내 주세요.</p>
       <div class="c-card">
-        <span class="c-label">아이스톡에서 검색</span>
         <strong id="contact-name">부광고 이용휘</strong>
         <button class="copy" id="copy" type="button">이름 복사</button>
       </div>
-    </div>
-  </section>
+    </aside>
+  </header>
+
+  <main class="grid" id="grid"></main>
 
   <footer class="foot">© 2026 휘쌤 · 부광고등학교 이용휘</footer>
 
@@ -136,6 +132,9 @@
   modal.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); goG(gi + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); goG(gi - 1); } });
   modal.addEventListener("click", e => { if (e.target === modal || e.target.closest(".m-close, [data-close]")) modal.close(); });
 
+  document.querySelector(".top-cta").addEventListener("click", () => {
+    const c = $("contact"); c.classList.remove("flash"); void c.offsetWidth; c.classList.add("flash");
+  });
   $("copy").addEventListener("click", async () => {
     const b = $("copy");
     try { await navigator.clipboard.writeText($("contact-name").textContent); b.textContent = "복사했어요"; }
