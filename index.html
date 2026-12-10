@@ -110,13 +110,14 @@
     G = g;
     $("g-track").innerHTML = g.map((x, i) => `<figure class="g-item"><img src="${esc(x.src)}" alt="${esc(p.name)} 화면 ${i + 1}" ${i ? 'loading="lazy"' : ""}></figure>`).join("");
     $("g-dots").innerHTML = g.length > 1 ? g.map((_, i) => `<button type="button" aria-label="${i + 1}번째 화면" data-g="${i}"></button>`).join("") : "";
-    $("g-track").scrollLeft = 0; setG(0);
     $("m-desc").textContent = p.description;
     $("m-feat").innerHTML = p.features.map(f => `<li>${esc(f)}</li>`).join("");
     $("m-links").innerHTML = !p.links.length ? `<span class="btn off">링크 준비 중</span>` : p.links.map((l, i) => l.url.startsWith("#")
       ? `<a class="btn${i ? " ghost" : ""}" href="${esc(l.url)}" data-close>${esc(l.label)} →</a>`
       : `<a class="btn${i ? " ghost" : ""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("");
     modal.showModal();
+    clearTimeout(gTimer);
+    $("g-track").scrollTo({ left: 0, behavior: "instant" }); setG(0);
   });
   let G = [], gi = 0;
   const track = $("g-track");
