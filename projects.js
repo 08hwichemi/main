@@ -10,7 +10,7 @@ window.PROJECTS = [
     description: "교무실 TV나 키오스크에 띄워 두는 학교 대시보드입니다. 시계·시간표·공지·급식·날씨·할 일이 한 화면에 모여 있어, 선생님들이 지나가다 봐도 오늘 필요한 정보를 바로 확인할 수 있습니다. 처음에는 구글 앱스크립트와 구글시트로 만들었고, 지금은 GitHub Pages와 Supabase로 옮겨 더 빠르고 안정적으로 돌아갑니다.",
     features: ["내 시간표·학년 시간표·월간 일정표를 한 화면에서 확인", "공지와 소담소담 게시판, 개인 할 일 목록", "급식·날씨·학사일정·뉴스 자동 표시", "야자·급식·아침 감독표와 교무 양식 모음", "선생님 계정 로그인, 휴대폰용 라이트 버전 제공"],
     links: [{ label: "바로 열기", url: "https://08hwichemi.github.io/smartboard/" },
-            { label: "라이트 버전", url: "https://08hwichemi.github.io/smartboard/lite.html" }]
+            { label: "라이트 버전 설명서", url: "https://08hwichemi.github.io/smartboard/lite-guide.html" }]
   },
   {
     id: "interview-on", gallery: [{ src: "assets/shots/interview-on/1.webp", caption: "학생 앱: 첫 화면 · 면접 후기 · 기출 질문" }, { src: "assets/shots/interview-on/2.webp", caption: "학생 앱: 모의 면접 질문 세팅 · 후기 쓰기" }, { src: "assets/shots/interview-on/3.webp", caption: "교사용 PC: 학생별 면접 준비와 질문지" }, { src: "assets/shots/interview-on/4.webp", caption: "교사용 PC: 학생 답안 연습장 확인" }],
