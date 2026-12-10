@@ -76,6 +76,6 @@ window.PROJECTS = [
     category: "업무 자동화", tagline: "새 파일 자동 정리 (PC)",
     description: "바탕화면과 다운로드 폴더에 쌓이는 파일을 정리해 주는 Windows 프로그램입니다. 새 파일이 저장되면 작은 창이 떠서 추천 폴더를 보여 주고, 클릭 한두 번이면 원하는 곳으로 옮겨 줍니다. 쓰면 쓸수록 \"이런 파일은 여기로\"라는 규칙이 쌓여 점점 손이 덜 갑니다.",
     features: ["새 파일이 생기면 정리 창 자동 표시", "파일 이름을 보고 폴더 추천, 규칙 자동 학습", "쌓인 파일을 한꺼번에 자동 분류", "PC 전체 파일 빠른 검색과 이름 한꺼번에 바꾸기", "한 번 설치하면 스스로 업데이트"],
-    links: [{ label: "설치 파일 받기", url: "https://github.com/08hwichemi/file-organizer-releases/releases/latest" }]
+    links: [{ label: "설명서 보기", url: "https://08hwichemi.github.io/file-organizer-releases/" }, { label: "설치 파일 받기", url: "https://github.com/08hwichemi/file-organizer-releases/releases/latest" }]
   }
 ];
