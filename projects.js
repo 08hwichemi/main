@@ -13,7 +13,7 @@ window.PROJECTS = [
             { label: "라이트 버전", url: "https://08hwichemi.github.io/smartboard/lite.html" }]
   },
   {
-    id: "interview-on", gallery: [{ src: "assets/shots/interview-on/1.webp", caption: "학생용 첫 화면" }, { src: "assets/shots/interview-on/2.webp", caption: "실전 면접 후기" }, { src: "assets/shots/interview-on/3.webp", caption: "대학별 기출 질문" }, { src: "assets/shots/interview-on/4.webp", caption: "모의 면접 질문 세팅" }],
+    id: "interview-on", gallery: [{ src: "assets/shots/interview-on/1.webp", caption: "학생 앱: 첫 화면 · 면접 후기 · 기출 질문" }, { src: "assets/shots/interview-on/2.webp", caption: "학생 앱: 모의 면접 질문 세팅 · 후기 쓰기" }, { src: "assets/shots/interview-on/3.webp", caption: "교사용 PC: 학생별 면접 준비와 질문지" }, { src: "assets/shots/interview-on/4.webp", caption: "교사용 PC: 학생 답안 연습장 확인" }],
     name: "면접ON", icon: "assets/icons/interview-on.png", color: "#7c4dff",
     category: "진로·진학", tagline: "대입 면접 준비 앱",
     description: "고등학생의 대입 면접 준비를 돕는 앱입니다. 선배들이 남긴 면접 후기와 대학별 기출 질문을 찾아보고, 자기 생활기록부에 맞춘 질문으로 실제 면접처럼 시간을 재며 답변을 녹음해 연습합니다. 선생님은 교사용 화면에서 모의면접을 진행하고 결과 리포트를 학생에게 돌려줍니다. 휴대폰 홈 화면에 앱처럼 설치해 쓸 수 있습니다.",
@@ -38,7 +38,7 @@ window.PROJECTS = [
     links: [{ label: "바로 열기", url: "https://08hwichemi.github.io/lab-manager/" }]
   },
   {
-    id: "movingclass", gallery: [{ src: "assets/shots/movingclass/1.webp", caption: "교시별 이동수업 목록" }, { src: "assets/shots/movingclass/2.webp", caption: "학생 좌석 출석" }, { src: "assets/shots/movingclass/3.webp", caption: "좌석 배치와 출석 확인" }, { src: "assets/shots/movingclass/4.webp", caption: "담임용 반별 출결" }],
+    id: "movingclass", gallery: [{ src: "assets/shots/movingclass/1.webp", caption: "교사: 교시별 수업과 좌석 출석부" }, { src: "assets/shots/movingclass/2.webp", caption: "학생: 좌석 출석 · 출결 기록 · 수업 변경" }, { src: "assets/shots/movingclass/3.webp", caption: "담임: 반별 출결과 주간 출결" }, { src: "assets/shots/movingclass/4.webp", caption: "부광고톡: 선생님과 학생 대화" }, { src: "assets/shots/movingclass/5.webp", caption: "수업 세팅과 관리자 화면" }],
     name: "부광고ON", icon: "assets/icons/movingclass.png", color: "#2f855a",
     category: "학교 운영", tagline: "이동수업 출석·좌석 관리",
     description: "이동수업 교실에서 출석을 빠르게 확인하는 앱입니다. 학생은 휴대폰으로 자기 자리를 눌러 출석하고, 선생님은 교시별 출석부와 좌석 배치를 실시간으로 봅니다. 담임 선생님은 자기 반 학생들이 어느 교실에서 출석했는지 반별로 한눈에 확인할 수 있습니다.",
@@ -62,12 +62,13 @@ window.PROJECTS = [
     links: [{ label: "바로 열기", url: "https://08hwichemi3.github.io/susi/" }]
   },
   {
-    id: "worksheet-guide", name: "AI 학습지 만들기", icon: "assets/icons/worksheet-guide.svg", color: "#c2410c",
-    shot: "assets/shots/worksheet-guide.svg",
-    category: "AI 활용 가이드", tagline: "Claude로 학습지 만드는 방법",
-    description: "프로그램이 아니라, Claude를 이용해 수업용 학습지를 직접 만드는 방법을 알려 주는 안내서입니다. 단원과 활동을 정해 요청하는 것부터 시안을 고르고 다듬어 인쇄용으로 정리하는 것까지, 처음 써 보는 선생님도 따라 할 수 있게 단계별로 정리했습니다.",
-    features: ["Claude에게 학습지를 요청하는 방법", "단원·활동에 맞춰 구성과 문항 다듬기", "디자인 시안 고르고 인쇄용으로 정리하기"],
-    links: []
+    id: "worksheet-guide", gallery: [{ src: "assets/shots/worksheet-guide/1.webp", caption: "표지: 화학이랑 놀자 · 1단원 산 염기 평형" }, { src: "assets/shots/worksheet-guide/2.webp", caption: "STEP 1 개념 잡기" }, { src: "assets/shots/worksheet-guide/3.webp", caption: "STEP 2 탐구 하기" }, { src: "assets/shots/worksheet-guide/4.webp", caption: "STEP 3 실력 다지기" }],
+    name: "화학이랑 놀자", icon: "assets/icons/worksheet-guide.svg", color: "#c2410c",
+    shot: "assets/shots/worksheet-guide.webp",
+    category: "AI 학습지", tagline: "Claude로 만든 단계별 화학 학습지",
+    description: "휘쌤이 Claude를 이용해 직접 만든 화학 학습지입니다. 2027학년도 '화학 반응의 세계' 1단원 산 염기 평형을 개념 잡기, 탐구 하기, 실력 다지기 세 단계로 나누고, 캐릭터 케미와 몰리가 학생 옆에서 설명을 거들어 줍니다. 프로그램이 아니라 Claude로 이런 학습지를 만드는 과정 자체를 강의·연수에서 안내합니다.",
+    features: ["표지와 단원 목차: 산과 염기, 중화 적정 곡선, 염의 가수 분해, 완충 작용", "STEP 1 개념 잡기: 핵심 개념 정리와 빈칸 개념 확인", "STEP 2 탐구 하기: 실험 자료 해석과 탐구 질문", "STEP 3 실력 다지기: 수능형 문항과 풀이", "교사용에는 풀이와 정답이 함께 들어 있음"],
+    links: [{ label: "만드는 방법 문의하기", url: "#contact" }]
   },
   {
     id: "file-organizer", gallery: [{ src: "assets/shots/file-organizer/1.webp", caption: "새 파일이 생기면 정리 창이 떠요" }, { src: "assets/shots/file-organizer/2.webp", caption: "정리 창" }, { src: "assets/shots/file-organizer/3.webp", caption: "자동 분류" }, { src: "assets/shots/file-organizer/4.webp", caption: "파일 찾기" }, { src: "assets/shots/file-organizer/5.webp", caption: "이름 한꺼번에 바꾸기" }],

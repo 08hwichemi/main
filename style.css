@@ -100,25 +100,25 @@ img { max-width: 100%; }
 
 /* 설명 창 */
 dialog:focus, dialog:focus-visible { outline: none; }
-dialog { border: 0; padding: 0; background: transparent; margin: auto; width: min(860px, calc(100% - 32px)); overflow: visible; }
+dialog { border: 0; padding: 0; background: transparent; color: var(--ink); margin: auto; width: min(1120px, calc(100% - 32px)); overflow: visible; }
 dialog::backdrop { background: rgba(18, 22, 40, .45); backdrop-filter: blur(6px); }
 dialog[open] .m-inner { animation: pop .28s cubic-bezier(.2, .9, .3, 1.2); }
 @keyframes pop { from { opacity: 0; transform: translateY(20px) scale(.97); } }
-.m-inner { position: relative; background: #fff; border-radius: 28px; padding: 26px; max-height: 90vh; overflow: auto;
+.m-inner { position: relative; background: #fff; color: var(--ink); border-radius: 28px; padding: 24px 26px 26px; max-height: calc(100vh - 32px); overflow: auto;
   box-shadow: 0 40px 80px -20px rgba(0,0,0,.45);
   background-image: linear-gradient(var(--c), var(--c)); background-size: 100% 6px; background-repeat: no-repeat; }
 .m-close { position: absolute; top: 18px; right: 18px; width: 40px; height: 40px; border-radius: 50%; border: 0;
   background: #f1f2f7; cursor: pointer; font-size: 15px; color: #555; }
 .m-close:hover { background: #e4e6ef; }
-.m-head { display: flex; gap: 14px; align-items: center; margin-bottom: 18px; padding-right: 44px; }
+.m-head { display: flex; gap: 14px; align-items: center; margin-bottom: 16px; padding-right: 48px; }
 .m-icon { width: 58px; height: 58px; border-radius: 16px; object-fit: cover; box-shadow: 0 6px 14px -6px rgba(0,0,0,.35); }
-.m-head h2 { font-size: 25px; font-weight: 700; letter-spacing: -.03em; }
+.m-head h2 { color: var(--ink); line-height: 1.25; font-size: 25px; font-weight: 700; letter-spacing: -.03em; }
 .m-head p { color: var(--muted); font-size: 15px; }
 .gal { position: relative; border-radius: 18px; overflow: hidden; background: color-mix(in srgb, var(--c) 7%, #eef0f6); }
 .g-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; aspect-ratio: 16 / 10; outline: none; }
 .g-track::-webkit-scrollbar { display: none; }
-.g-item { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; margin: 0; display: grid; place-items: center; padding: 14px; }
-.g-item img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; box-shadow: 0 10px 28px -14px rgba(0,0,0,.45); background: #fff; }
+.g-item { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; margin: 0; position: relative; }
+.g-item img { position: absolute; inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); object-fit: contain; border-radius: 10px; }
 .g-nav { position: absolute; top: 50%; translate: 0 -50%; width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer;
   background: rgba(255,255,255,.92); color: var(--ink); font-size: 26px; line-height: 1; box-shadow: 0 6px 16px -6px rgba(0,0,0,.35); }
 .g-nav.prev { left: 10px; } .g-nav.next { right: 10px; }
@@ -128,9 +128,12 @@ dialog[open] .m-inner { animation: pop .28s cubic-bezier(.2, .9, .3, 1.2); }
 .g-dots button { width: 9px; height: 9px; padding: 0; border-radius: 99px; border: 0; background: #d5d8e3; cursor: pointer; transition: .2s; }
 .g-dots button.on { width: 22px; background: var(--c); }
 .m-shot { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 18px; display: block; background: #eef0f6; }
-.m-desc { margin: 20px 0 14px; font-size: 16.5px; line-height: 1.75; color: #2c3148; }
-.m-feat { list-style: none; display: grid; gap: 8px; margin-bottom: 24px; }
-.m-feat li { position: relative; padding-left: 28px; font-size: 15.5px; color: #3a4160; line-height: 1.55; }
+.m-body { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 26px; align-items: start; }
+.m-media { min-width: 0; }
+.m-text { display: flex; flex-direction: column; }
+.m-desc { margin: 0 0 14px; font-size: 15.5px; line-height: 1.7; color: #2c3148; }
+.m-feat { list-style: none; display: grid; gap: 7px; margin-bottom: 20px; }
+.m-feat li { position: relative; padding-left: 28px; font-size: 14.5px; color: #3a4160; line-height: 1.55; }
 .m-feat li::before { content: "✓"; position: absolute; left: 0; top: 2px; width: 19px; height: 19px; border-radius: 50%;
   display: grid; place-items: center; font-size: 11px; font-weight: 700; color: #fff; background: var(--c); }
 .m-links { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -142,6 +145,7 @@ dialog[open] .m-inner { animation: pop .28s cubic-bezier(.2, .9, .3, 1.2); }
 .btn.ghost { background: color-mix(in srgb, var(--c) 10%, white); color: var(--c); box-shadow: none; }
 
 @media (max-width: 1080px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .m-body { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
 @media (max-width: 720px) { .c-box { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 600px) {
   .top { padding: 16px 16px 0; }

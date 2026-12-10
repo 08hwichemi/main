@@ -51,15 +51,21 @@
         <img class="m-icon" id="m-icon" alt="">
         <div><h2 id="m-name"></h2><p id="m-tag"></p></div>
       </div>
-      <div class="gal">
-        <div class="g-track" id="g-track" tabindex="0" aria-label="앱 화면"></div>
-        <button class="g-nav prev" type="button" id="g-prev" aria-label="이전 화면">‹</button>
-        <button class="g-nav next" type="button" id="g-next" aria-label="다음 화면">›</button>
+      <div class="m-body">
+        <div class="m-media">
+          <div class="gal">
+            <div class="g-track" id="g-track" tabindex="0" aria-label="앱 화면"></div>
+            <button class="g-nav prev" type="button" id="g-prev" aria-label="이전 화면">‹</button>
+            <button class="g-nav next" type="button" id="g-next" aria-label="다음 화면">›</button>
+          </div>
+          <div class="g-bar"><span id="g-cap"></span><span class="g-dots" id="g-dots"></span></div>
+        </div>
+        <div class="m-text">
+          <p class="m-desc" id="m-desc"></p>
+          <ul class="m-feat" id="m-feat"></ul>
+          <div class="m-links" id="m-links"></div>
+        </div>
       </div>
-      <div class="g-bar"><span id="g-cap"></span><span class="g-dots" id="g-dots"></span></div>
-      <p class="m-desc" id="m-desc"></p>
-      <ul class="m-feat" id="m-feat"></ul>
-      <div class="m-links" id="m-links"></div>
     </div>
   </dialog>
 
@@ -107,8 +113,9 @@
     $("g-track").scrollLeft = 0; setG(0);
     $("m-desc").textContent = p.description;
     $("m-feat").innerHTML = p.features.map(f => `<li>${esc(f)}</li>`).join("");
-    $("m-links").innerHTML = !p.links.length ? `<span class="btn off">링크 준비 중</span>` : p.links.map((l, i) =>
-      `<a class="btn${i ? " ghost" : ""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("");
+    $("m-links").innerHTML = !p.links.length ? `<span class="btn off">링크 준비 중</span>` : p.links.map((l, i) => l.url.startsWith("#")
+      ? `<a class="btn${i ? " ghost" : ""}" href="${esc(l.url)}" data-close>${esc(l.label)} →</a>`
+      : `<a class="btn${i ? " ghost" : ""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("");
     modal.showModal();
   });
   let G = [], gi = 0;
@@ -126,7 +133,7 @@
   $("g-next").addEventListener("click", () => goG(gi + 1));
   $("g-dots").addEventListener("click", e => { const b = e.target.closest("button"); if (b) goG(+b.dataset.g); });
   modal.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); goG(gi + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); goG(gi - 1); } });
-  modal.addEventListener("click", e => { if (e.target === modal || e.target.closest(".m-close")) modal.close(); });
+  modal.addEventListener("click", e => { if (e.target === modal || e.target.closest(".m-close, [data-close]")) modal.close(); });
 
   $("copy").addEventListener("click", async () => {
     const b = $("copy");
