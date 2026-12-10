@@ -14,10 +14,10 @@
 <body>
   <div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
 
+  <div class="page" id="page">
   <nav class="top">
     <a class="brand" href="#"><img src="assets/icons/brand.svg" alt=""><span>휘쌤</span><small>업무 도구 모음</small></a>
     <div class="badge"><span class="dot"></span><span><span id="count"></span>개의 도구를 학교에서 쓰고 있어요</span></div>
-    <a class="top-cta" href="#contact">강의·문의</a>
   </nav>
 
   <header class="hero">
@@ -39,6 +39,7 @@
   <main class="grid" id="grid"></main>
 
   <footer class="foot">© 2026 휘쌤 · 부광고등학교 이용휘</footer>
+  </div>
 
   <dialog id="modal" aria-labelledby="m-name">
     <div class="m-inner">
@@ -132,9 +133,19 @@
   modal.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); goG(gi + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); goG(gi - 1); } });
   modal.addEventListener("click", e => { if (e.target === modal || e.target.closest(".m-close, [data-close]")) modal.close(); });
 
-  document.querySelector(".top-cta").addEventListener("click", () => {
-    const c = $("contact"); c.classList.remove("flash"); void c.offsetWidth; c.classList.add("flash");
-  });
+  // 넓은 화면(카드 5열)에서는 화면 높이에 꽉 차도록 전체 크기를 맞춘다
+  const page = $("page");
+  const fit = () => {
+    page.style.zoom = "";
+    if (innerWidth < 1400 || !("zoom" in page.style)) return;
+    // 0.85배까지 줄이고 1.8배까지 키운다
+    let lo = 0.85, hi = 1.8;
+    const h = z => { page.style.zoom = z; return page.getBoundingClientRect().height; };
+    for (let i = 0; i < 10; i++) { const m = (lo + hi) / 2; if (h(m) <= innerHeight - 8) lo = m; else hi = m; }
+    page.style.zoom = lo.toFixed(3);
+  };
+  let fitT; addEventListener("resize", () => { clearTimeout(fitT); fitT = setTimeout(fit, 80); });
+  document.fonts.ready.then(fit); fit();
   $("copy").addEventListener("click", async () => {
     const b = $("copy");
     try { await navigator.clipboard.writeText($("contact-name").textContent); b.textContent = "복사했어요"; }
