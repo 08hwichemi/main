@@ -62,12 +62,12 @@ window.PROJECTS = [
     links: [{ label: "바로 열기", url: "https://08hwichemi3.github.io/susi/" }]
   },
   {
-    id: "worksheet-guide", gallery: [{ src: "assets/shots/worksheet-guide/1.webp", caption: "표지: 화학이랑 놀자 · 1단원 산 염기 평형" }, { src: "assets/shots/worksheet-guide/2.webp", caption: "STEP 1 개념 잡기" }, { src: "assets/shots/worksheet-guide/3.webp", caption: "STEP 2 탐구 하기" }, { src: "assets/shots/worksheet-guide/4.webp", caption: "STEP 3 실력 다지기" }],
-    name: "화학이랑 놀자", icon: "assets/icons/worksheet-guide.svg", color: "#c2410c",
+    id: "worksheet-guide", gallery: [{ src: "assets/shots/worksheet-guide/1.webp", caption: "예시(화학) 표지: 화학이랑 놀자 · 1단원 산 염기 평형" }, { src: "assets/shots/worksheet-guide/2.webp", caption: "예시(화학) STEP 1 개념 잡기" }, { src: "assets/shots/worksheet-guide/3.webp", caption: "예시(화학) STEP 2 탐구 하기" }, { src: "assets/shots/worksheet-guide/4.webp", caption: "예시(화학) STEP 3 실력 다지기" }],
+    name: "과목별 학습지 만들기", icon: "assets/icons/worksheet-guide.svg", color: "#c2410c",
     shot: "assets/shots/worksheet-guide.webp",
-    category: "AI 학습지", tagline: "Claude로 만든 단계별 화학 학습지",
-    description: "휘쌤이 Claude를 이용해 직접 만든 화학 학습지입니다. 2027학년도 '화학 반응의 세계' 1단원 산 염기 평형을 개념 잡기, 탐구 하기, 실력 다지기 세 단계로 나누고, 캐릭터 케미와 몰리가 학생 옆에서 설명을 거들어 줍니다. 프로그램이 아니라 Claude로 이런 학습지를 만드는 과정 자체를 강의·연수에서 안내합니다.",
-    features: ["표지와 단원 목차: 산과 염기, 중화 적정 곡선, 염의 가수 분해, 완충 작용", "STEP 1 개념 잡기: 핵심 개념 정리와 빈칸 개념 확인", "STEP 2 탐구 하기: 실험 자료 해석과 탐구 질문", "STEP 3 실력 다지기: 수능형 문항과 풀이", "교사용에는 풀이와 정답이 함께 들어 있음"],
+    category: "AI 학습지", tagline: "Claude로 만드는 우리 과목 학습지",
+    description: "프로그램 없이 Claude와 대화하며 수업에 바로 쓸 학습지를 만드는 방법입니다. 단원 내용과 원하는 구성을 알려 주면 표지·목차부터 개념 정리, 탐구 활동, 문항과 풀이까지 단계별 학습지가 완성됩니다. 화학, 국어 등 실제 수업용으로 만든 예시를 보여 드리며, 선생님 과목에 맞게 만드는 과정을 강의·연수에서 함께 실습합니다.",
+    features: ["과목과 단원만 정하면 표지·목차까지 한 번에 구성", "개념 잡기 → 탐구 하기 → 실력 다지기 단계별 구성", "학생용과 교사용(풀이·정답 포함)을 함께 만들기", "캐릭터·말풍선 등 우리 반에 맞는 디자인 꾸미기", "예시: 화학 '화학 반응의 세계', 국어 학습지"],
     links: [{ label: "만드는 방법 문의하기", url: "#contact" }]
   },
   {
