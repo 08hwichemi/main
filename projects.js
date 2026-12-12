@@ -65,10 +65,19 @@ window.PROJECTS = [
     id: "worksheet-guide", gallery: [{ src: "assets/shots/worksheet-guide/1.webp", caption: "예시(화학) 표지: 화학이랑 놀자 · 1단원 산 염기 평형" }, { src: "assets/shots/worksheet-guide/2.webp", caption: "예시(화학) STEP 1 개념 잡기" }, { src: "assets/shots/worksheet-guide/3.webp", caption: "예시(화학) STEP 2 탐구 하기" }, { src: "assets/shots/worksheet-guide/4.webp", caption: "예시(화학) STEP 3 실력 다지기" }],
     name: "과목별 학습지 만들기", icon: "assets/icons/worksheet-guide.svg", color: "#c2410c",
     shot: "assets/shots/worksheet-guide.webp",
-    category: "AI 학습지", tagline: "Claude로 만드는 우리 과목 학습지",
+    category: "AI 활용", tagline: "Claude로 만드는 우리 과목 학습지",
     description: "프로그램 없이 Claude와 대화하며 수업에 바로 쓸 학습지를 만드는 방법입니다. 단원 내용과 원하는 구성을 알려 주면 표지·목차부터 개념 정리, 탐구 활동, 문항과 풀이까지 단계별 학습지가 완성됩니다. 화학, 국어 등 실제 수업용으로 만든 예시를 보여 드리며, 선생님 과목에 맞게 만드는 과정을 강의·연수에서 함께 실습합니다.",
     features: ["과목과 단원만 정하면 표지·목차까지 한 번에 구성", "개념 잡기 → 탐구 하기 → 실력 다지기 단계별 구성", "학생용과 교사용(풀이·정답 포함)을 함께 만들기", "캐릭터·말풍선 등 우리 반에 맞는 디자인 꾸미기", "예시: 화학 '화학 반응의 세계', 국어 학습지"],
     links: [{ label: "만드는 방법 문의하기", url: "#contact" }]
+  },
+  {
+    id: "claude-lecture", gallery: [{ src: "assets/shots/claude-lecture/1.webp", caption: "표지: 교사 AI 연수 · Claude 똑똑하게 쓰기" }, { src: "assets/shots/claude-lecture/2.webp", caption: "오늘의 순서: 일곱 단계로 진행" }, { src: "assets/shots/claude-lecture/3.webp", caption: "Claude 알기: 일의 무게에 맞는 모델 고르기" }, { src: "assets/shots/claude-lecture/4.webp", caption: "사용량 알기: 대화가 길수록 한 번 묻는 값이 커지는 이유" }, { src: "assets/shots/claude-lecture/5.webp", caption: "작업 지침: Claude가 먼저 요청 종류를 판단하게 하기" }, { src: "assets/shots/claude-lecture/6.webp", caption: "실습: 시험범위로 정하고 단원별 학습지 만들기" }],
+    name: "Claude 똑똑하게 쓰기", icon: "assets/icons/claude-lecture.svg", color: "#c96442",
+    shot: "assets/shots/claude-lecture.webp",
+    category: "AI 활용", tagline: "교사 AI 연수 · 강의",
+    description: "선생님들이 Claude를 업무와 수업에 바로 쓸 수 있도록 만든 교사 연수입니다. 처음 쓰는 분과 이미 써 본 분 모두를 위해 기초부터 심화까지 일곱 단계로 진행합니다. 화면과 모델 고르기 같은 기본기부터 사용량을 아끼는 법, 휘쌤이 실제로 쓰는 작업 지침까지 다루고, 연수 중에 함께 세팅한 뒤 학습지 만들기를 직접 실습합니다.",
+    features: ["Claude 알기: 화면 구성, 모델·노력 수준 고르기, 질문하는 법", "사용량 알기: 한도가 줄어드는 원리와 아끼는 방법", "작업 지침: 실제로 쓰는 지침 원문과 A·B·C 원리", "커넥터와 Claude in Chrome으로 내 앱·웹 연결하기", "12단계 함께 세팅하기와 학습지 만들기 실습"],
+    links: [{ label: "강의·연수 요청하기", url: "#contact" }]
   },
   {
     id: "file-organizer", gallery: [{ src: "assets/shots/file-organizer/1.webp", caption: "새 파일이 생기면 정리 창이 떠요" }, { src: "assets/shots/file-organizer/2.webp", caption: "정리 창" }, { src: "assets/shots/file-organizer/3.webp", caption: "자동 분류" }, { src: "assets/shots/file-organizer/4.webp", caption: "파일 찾기" }, { src: "assets/shots/file-organizer/5.webp", caption: "이름 한꺼번에 바꾸기" }],
