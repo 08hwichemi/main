@@ -13,12 +13,12 @@ window.PROJECTS = [
     links: [{ label: "강의·연수 요청하기", url: "#contact" }]
   },
   {
-    id: "worksheet-guide", gallery: [{ src: "assets/shots/worksheet-guide/1.webp", caption: "예시(화학) 표지: 화학이랑 놀자 · 1단원 산 염기 평형" }, { src: "assets/shots/worksheet-guide/2.webp", caption: "예시(화학) STEP 1 개념 잡기" }, { src: "assets/shots/worksheet-guide/3.webp", caption: "예시(화학) STEP 2 탐구 하기" }, { src: "assets/shots/worksheet-guide/4.webp", caption: "예시(화학) STEP 3 실력 다지기" }],
+    id: "worksheet-guide", gallery: [{ src: "assets/shots/worksheet-guide/1.webp", caption: "예시(화학) 표지: 화학이랑 놀자 · 1단원 산 염기 평형" }, { src: "assets/shots/worksheet-guide/2.webp", caption: "예시(화학) 단원 첫 쪽: 이 단원에서 배울 내용" }, { src: "assets/shots/worksheet-guide/3.webp", caption: "예시(화학) STEP 1 개념 잡기" }, { src: "assets/shots/worksheet-guide/4.webp", caption: "예시(화학) STEP 2 탐구 하기" }, { src: "assets/shots/worksheet-guide/5.webp", caption: "예시(화학) STEP 3 실력 다지기" }, { src: "assets/shots/worksheet-guide/6.webp", caption: "예시(화학) 단원 마무리: 한눈에 정리하기" }, { src: "assets/shots/worksheet-guide/7.webp", caption: "예시(화학) 2단원 표지: 산화·환원 반응" }, { src: "assets/shots/worksheet-guide/8.webp", caption: "예시(화학) 3단원 표지: 탄소 화합물과 반응" }],
     name: "과목별 학습지 만들기", icon: "assets/icons/worksheet-guide.svg", color: "#c2410c",
     shot: "assets/shots/worksheet-guide.webp",
     category: "AI 활용", tagline: "Claude로 만드는 우리 과목 학습지",
     description: "프로그램 없이 Claude와 대화하며 수업에 바로 쓸 학습지를 만드는 방법입니다. 단원 내용과 원하는 구성을 알려 주면 표지·목차부터 개념 정리, 탐구 활동, 문항과 풀이까지 단계별 학습지가 완성됩니다. 화학, 국어 등 실제 수업용으로 만든 예시를 보여 드리며, 선생님 과목에 맞게 만드는 과정을 강의·연수에서 함께 실습합니다.",
-    features: ["과목과 단원만 정하면 표지·목차까지 한 번에 구성", "개념 잡기 → 탐구 하기 → 실력 다지기 단계별 구성", "학생용과 교사용(풀이·정답 포함)을 함께 만들기", "캐릭터·말풍선 등 우리 반에 맞는 디자인 꾸미기", "예시: 화학 '화학 반응의 세계', 국어 학습지"],
+    features: ["과목과 단원만 정하면 표지·목차까지 한 번에 구성", "개념 잡기 → 탐구 하기 → 실력 다지기 단계별 구성", "학생용과 교사용(풀이·정답 포함)을 함께 만들기", "캐릭터·말풍선 등 우리 반에 맞는 디자인 꾸미기", "예시: 화학 '화학 반응의 세계'(3개 단원 90쪽), 국어 학습지"],
     links: [{ label: "만드는 방법 문의하기", url: "#contact" }]
   },
   {
