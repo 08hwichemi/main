@@ -55,11 +55,12 @@ window.PROJECTS = [
     links: [{ label: "바로 열기", url: "https://08hwichemi.github.io/lab-manager/" }]
   },
   {
-    id: "v-lab", gallery: [{ src: "assets/shots/v-lab/1.webp", caption: "과목별 실험 목록" }, { src: "assets/shots/v-lab/2.webp", caption: "광합성 단계별 탐구" }, { src: "assets/shots/v-lab/3.webp", caption: "판 경계 시뮬레이터" }, { src: "assets/shots/v-lab/4.webp", caption: "반응 속도 요인 관찰" }],
+    id: "v-lab", gallery: [{ src: "assets/shots/v-lab/1.webp?v=1227", caption: "과목별 실험 목록" }, { src: "assets/shots/v-lab/2.webp?v=1227", caption: "과목 고른 화면" }, { src: "assets/shots/v-lab/3.webp?v=1227", caption: "어둡게 보기" }, { src: "assets/shots/v-lab/4.webp?v=1227", caption: "물리: 케플러 법칙" }, { src: "assets/shots/v-lab/5.webp?v=1227", caption: "화학: 반응 속도" }, { src: "assets/shots/v-lab/6.webp?v=1227", caption: "화학: 분자 모형" }, { src: "assets/shots/v-lab/7.webp?v=1227", caption: "생명: 광합성" }, { src: "assets/shots/v-lab/8.webp?v=1227", caption: "지구: 판 경계" }, { src: "assets/shots/v-lab/9.webp?v=1227", caption: "환경: 산성비 게임" }, { src: "assets/shots/v-lab/10.webp?v=1227", caption: "떠 있는 계산기" }, { src: "assets/shots/v-lab/11.webp?v=1227", caption: "부록: 주기율표" }, { src: "assets/shots/v-lab/12.webp?v=1227", caption: "휴대폰 화면" }],
     name: "V-Lab", icon: "assets/icons/v-lab.png", color: "#0ea5a4",
+    shot: "assets/shots/v-lab.webp?v=1227",
     category: "수업·과학", tagline: "가상 과학 실험실",
     description: "물리·화학·생명과학·지구과학·환경 가상 실험 40여 개를 한곳에 모은 실험실입니다. 설치 없이 브라우저에서 바로 열리고, 학생이 조건을 직접 바꿔 가며 결과를 관찰할 수 있어 실험 장비가 없거나 위험한 실험도 수업에서 다룰 수 있습니다. 실험마다 학습 목표와 사용 방법이 함께 들어 있습니다.",
-    features: ["과목별 실험 목록과 검색, 최근 본 실험", "분자 모형·광합성·판 구조론·반응 속도 등 시뮬레이션", "그래프와 실험 기록표가 자동으로 만들어짐", "단위 환산·계산기·주기율표 같은 도구 패널", "전체 화면 모드로 수업 화면에 바로 띄우기"],
+    features: ["과목별 실험 목록과 검색, 최근 본 실험", "분자 모형·광합성·판 구조론·반응 속도 등 시뮬레이션", "그래프와 실험 기록표가 자동으로 만들어짐", "단위 환산·주기율표까지 담은 계산기와 부록", "전체 화면 모드로 수업 화면에 바로 띄우기"],
     links: [{ label: "바로 열기", url: "https://08hwichemi.github.io/v-lab/" }]
   },
   {
