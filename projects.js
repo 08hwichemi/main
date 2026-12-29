@@ -22,7 +22,8 @@ window.PROJECTS = [
     links: [{ label: "만드는 방법 문의하기", url: "#contact" }]
   },
   {
-    id: "smartboard", gallery: [{ src: "assets/shots/smartboard/1.webp", caption: "교무실 TV에 띄우는 첫 화면" }, { src: "assets/shots/smartboard/2.webp", caption: "월간 일정표" }, { src: "assets/shots/smartboard/3.webp", caption: "공지·급식·할 일 영역" }, { src: "assets/shots/smartboard/4.webp", caption: "휴대폰에서 보는 화면" }],
+    id: "smartboard", gallery: [{ src: "assets/shots/smartboard/v2-01.webp", caption: "교무실 TV에 띄우는 새 첫 화면" }, { src: "assets/shots/smartboard/v2-02.webp", caption: "내 시간표와 다른 선생님 시간표" }, { src: "assets/shots/smartboard/v2-03.webp", caption: "공지·급식·뉴스·할 일" }, { src: "assets/shots/smartboard/v2-04.webp", caption: "테마 고르기: 색 12가지, 디자인 6가지" }, { src: "assets/shots/smartboard/v2-05.webp", caption: "테마 예시: 분홍 · 색면" }, { src: "assets/shots/smartboard/v2-06.webp", caption: "테마 예시: 다크 · 뜬 카드" }, { src: "assets/shots/smartboard/v2-07.webp", caption: "테마 예시: 민트 · 어두운 틀" }, { src: "assets/shots/smartboard/v2-08.webp", caption: "왼쪽 메뉴: 양식 만들기" }, { src: "assets/shots/smartboard/v2-09.webp", caption: "월간일정표" }, { src: "assets/shots/smartboard/v2-10.webp", caption: "좌석배치표" }, { src: "assets/shots/smartboard/v2-11.webp", caption: "대형 캘린더" }, { src: "assets/shots/smartboard/v2-12.webp", caption: "휴대폰: 첫 화면과 메뉴" }],
+    shot: "assets/shots/smartboard-v2.webp",
     name: "스마트보드", icon: "assets/icons/smartboard.png", color: "#3b6cf6",
     category: "학교 운영", tagline: "교무실 TV 대시보드",
     description: "교무실 TV나 키오스크에 띄워 두는 학교 대시보드입니다. 시계·시간표·공지·급식·날씨·할 일이 한 화면에 모여 있어, 선생님들이 지나가다 봐도 오늘 필요한 정보를 바로 확인할 수 있습니다. 처음에는 구글 앱스크립트와 구글시트로 만들었고, 지금은 GitHub Pages와 Supabase로 옮겨 더 빠르고 안정적으로 돌아갑니다.",
